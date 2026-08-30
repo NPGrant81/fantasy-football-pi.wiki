@@ -32,3 +32,16 @@ All contributors must understand these rules before writing code.
 
 ## 📦 Directory Structure (Simplified)
 
+/backend
+/routers
+/services
+/models
+/repositories
+/tests
+
+/frontend
+/src
+/components
+/pages
+/api
+/hooks
