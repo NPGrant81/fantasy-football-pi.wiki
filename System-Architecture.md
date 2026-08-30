@@ -45,3 +45,30 @@ All contributors must understand these rules before writing code.
 /pages
 /api
 /hooks
+
+
+---
+
+## 🔌 API Contract
+All endpoints must:
+- Use typed request/response models  
+- Include validation  
+- Follow REST conventions  
+- Be documented in the API Structure page  
+
+---
+
+## 🧪 Testing Expectations
+- Unit tests for services  
+- Integration tests for critical flows  
+- UAT validation documented in the wiki  
+
+---
+
+## 🧭 Design Principles
+- Predictability  
+- Maintainability  
+- Explicitness  
+- No magic  
+- No hidden coupling  
+
